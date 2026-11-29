@@ -30,7 +30,7 @@ ui_tab_legal <- tabPanel(
             "not use it for any other purpose. Uploaded files are held temporarily by the server while the session is open. Do not upload ",
             "personal or confidential information that you are not permitted to process. Only an anonymous visit counter is recorded."),
           h4("Citation"),
-          p("If ESCAP contributes to a thesis, report or publication, please cite it. The citation can be downloaded from the About tab."),
+          p("If ESCAP contributes to a thesis, report or publication, please cite it. The recommended citation is shown at the top of the app and will be updated when the journal article describing ESCAP is published."),
           h4("Copyright and third-party software"),
           p("\u00a9 2026 Dr. Md. Nahidul Islam, Gazipur Agricultural University. All rights reserved. ESCAP is built with R and Shiny and uses ",
             "open-source R packages (for example ggplot2, pls, agricolae, car, emmeans, plotly); each remains under its own license. ",

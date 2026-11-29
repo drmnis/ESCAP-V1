@@ -184,15 +184,6 @@
     contentType = "application/pdf"
   )
   
-  # Citation (EndNote) download ---------------------------------------------
-  output$download_citation <- downloadHandler(
-    filename = function() "citation.enw",
-    content = function(file) {
-      file.copy("www/citation.enw", file)
-    },
-    contentType = "application/x-endnote-refer"
-  )
-  
   # 11. R session info ------------------------------------------------------
   output$session_info <- renderPrint({
     sessionInfo()

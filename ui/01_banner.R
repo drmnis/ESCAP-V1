@@ -38,10 +38,9 @@ ui_banner <- tagList(
   
   tags$hr(),
   HTML(
-    "<p>Thank you for using this app. Please cite this app as:<br/>
-  Islam, M. N. (2022). <i>Chemometrics in nondestructive quality evaluation</i>.
-In <i>Nondestructive quality assessment techniques for fresh fruits and vegetables</i> (pp. 331\u2013355).
-Singapore: Springer Nature Singapore.</p>"
+    "<p>Thank you for using ESCAP. A journal article describing ESCAP is in preparation, and its full citation will be shown here once it is published.<br/>
+Until then, please cite the software as: Islam, M. N. (2026). <i>ESCAP: Easy Statistics, Chemometrics and Plotting</i> (Version 1.0.0) [Computer software]. Zenodo.
+<a href='https://doi.org/10.5281/zenodo.24559025' target='_blank'>https://doi.org/10.5281/zenodo.24559025</a></p>"
   ),
   tags$hr(),
   strong("Data files: .csv, .txt, .tsv, .xls or .xlsx (first row = column names)."),

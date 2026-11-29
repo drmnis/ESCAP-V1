@@ -62,10 +62,7 @@ ui_tab_about <- tabPanel(
               "Department of Food Engineering", br(),
               "Faculty of Agricultural and Bioresources Engineering", br(),
               "Gazipur Agricultural University (GAU), Gazipur-1706, Bangladesh", br(),
-              tags$a(href = "mailto:nahidul.islam@gau.edu.bd", "nahidul.islam@gau.edu.bd"),
-              br(), br(),
-              h5("Download citation (EndNote format)"),
-              downloadButton("download_citation", "Download citation.enw")
+              tags$a(href = "mailto:nahidul.islam@gau.edu.bd", "nahidul.islam@gau.edu.bd")
             )
           )
         )

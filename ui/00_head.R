@@ -4,6 +4,10 @@
 
 ui_head <- #############################################################
   tags$head(
+    tags$title("ESCAP: Easy Statistics, Chemometrics and Plotting"),
+    tags$link(rel = "icon", type = "image/x-icon", href = "favicon.ico"),
+    tags$link(rel = "icon", type = "image/png", sizes = "192x192", href = "escap_icon_192.png"),
+    tags$link(rel = "apple-touch-icon", sizes = "180x180", href = "apple-touch-icon.png"),
     tags$style(HTML("
 /* Sidebar background */
   .well {

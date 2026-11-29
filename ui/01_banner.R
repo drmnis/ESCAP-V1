@@ -18,9 +18,9 @@ ui_banner <- tagList(
       ),
       div(
         style = "margin-left:10px;",
-        tags$span(
+        tags$h1(
           "Easy Statistics, Chemometrics and Plotting",
-          style = "font-size:40px; font-weight:normal; color:#003366;"
+          style = "font-size:40px; font-weight:normal; color:#003366; margin:0;"
         )
       )
     ),

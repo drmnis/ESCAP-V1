@@ -8,6 +8,21 @@ ui_head <- #############################################################
     tags$link(rel = "icon", type = "image/x-icon", href = "favicon.ico"),
     tags$link(rel = "icon", type = "image/png", sizes = "192x192", href = "escap_icon_192.png"),
     tags$link(rel = "apple-touch-icon", sizes = "180x180", href = "apple-touch-icon.png"),
+    tags$meta(name = "description", content = "ESCAP (Easy Statistics, Chemometrics and Plotting) is a free, open-source web application for food, agricultural and laboratory research: t-tests, ANOVA with post-hoc letters, ANCOVA, regression and kinetics, epidemiology with odds ratios, design of experiments and response surfaces, NIR spectral preprocessing, PCA, PLSR and PLS-DA, and publication-ready graphs and reports, without coding."),
+    tags$meta(name = "keywords", content = "ESCAP, statistics, chemometrics, ANOVA, Duncan, Tukey, PLSR, PLS-DA, PCA, NIR spectroscopy, preprocessing, design of experiments, response surface, food science, agriculture, R Shiny"),
+    tags$meta(name = "author", content = "Md. Nahidul Islam, Gazipur Agricultural University"),
+    tags$meta(name = "robots", content = "index, follow"),
+    tags$link(rel = "canonical", href = "https://analysis.gau.edu.bd/"),
+    tags$meta(property = "og:type", content = "website"),
+    tags$meta(property = "og:site_name", content = "ESCAP"),
+    tags$meta(property = "og:title", content = "ESCAP: Easy Statistics, Chemometrics and Plotting"),
+    tags$meta(property = "og:description", content = "Free web app for statistics, chemometrics (PCA, PLSR, PLS-DA), design of experiments and publication-ready graphs for food and agricultural research. No coding needed."),
+    tags$meta(property = "og:url", content = "https://analysis.gau.edu.bd/"),
+    tags$meta(property = "og:image", content = "https://analysis.gau.edu.bd/escap_share.png"),
+    tags$meta(property = "og:image:width", content = "1200"),
+    tags$meta(property = "og:image:height", content = "630"),
+    tags$meta(name = "twitter:card", content = "summary_large_image"),
+    tags$script(type = "application/ld+json", HTML('{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ESCAP: Easy Statistics, Chemometrics and Plotting", "alternateName": "ESCAP", "url": "https://analysis.gau.edu.bd/", "description": "ESCAP (Easy Statistics, Chemometrics and Plotting) is a free, open-source web application for food, agricultural and laboratory research: t-tests, ANOVA with post-hoc letters, ANCOVA, regression and kinetics, epidemiology with odds ratios, design of experiments and response surfaces, NIR spectral preprocessing, PCA, PLSR and PLS-DA, and publication-ready graphs and reports, without coding.", "applicationCategory": "Statistical and scientific software", "operatingSystem": "Web browser", "softwareVersion": "1.0.0", "license": "https://www.gnu.org/licenses/gpl-3.0.html", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Md. Nahidul Islam", "email": "nahidul.islam@gau.edu.bd", "affiliation": {"@type": "CollegeOrUniversity", "name": "Gazipur Agricultural University", "url": "https://gau.edu.bd"}}, "codeRepository": "https://github.com/drmnis/ESCAP-V1", "sameAs": ["https://github.com/drmnis/ESCAP-V1", "https://doi.org/10.5281/zenodo.24559025"], "image": "https://analysis.gau.edu.bd/escap_icon_512.png", "keywords": "statistics, chemometrics, ANOVA, PLSR, PLS-DA, PCA, NIR spectroscopy, design of experiments, response surface methodology, food science, R Shiny"}')),
     tags$style(HTML("
 /* Sidebar background */
   .well {

@@ -5,6 +5,7 @@
 ui_head <- #############################################################
   tags$head(
     tags$script(HTML("if (location.protocol === 'http:' && location.hostname === 'analysis.gau.edu.bd') location.replace('https://analysis.gau.edu.bd' + location.pathname + location.search + location.hash);")),
+    tags$script(type = "application/ld+json", HTML('{"@context": "https://schema.org", "@type": "WebSite", "name": "ESCAP", "alternateName": ["ESCAP: Easy Statistics, Chemometrics and Plotting", "Easy Statistics, Chemometrics and Plotting"], "url": "https://analysis.gau.edu.bd/"}')),
     tags$title("ESCAP: Easy Statistics, Chemometrics and Plotting"),
     tags$link(rel = "icon", type = "image/x-icon", href = "favicon.ico"),
     tags$link(rel = "icon", type = "image/png", sizes = "192x192", href = "escap_icon_192.png"),
